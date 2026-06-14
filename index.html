@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feche o Portal!!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Fantasmas vão invadir nosso mundo!!!</h1>
+        <p id="contador">0</p>
+    </header>
+
+    <main>
+        <img src="img/imgPortal.png" alt="Imagem de Portal" onclick="umClick()">
+    </main>
+
+    <footer>
+        <h2>Clique para fechar o Portal</h2>
+        <p>Melhorias:</p>
+        <ul>
+            <li id="melhoriaMaisUm" onclick="melhoriaMaisUm()">
+                Mais Força! (+1 por clique) - Custo: 20
+            </li>
+
+            <li id="melhoriaAmigo" onclick="melhoriaAmigo()">
+                Amigo de anos (+1 a cada 2 segundos) - Custo: 100
+            </li>
+        </ul>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <div id="telaVitoria" class="modal">
+        <div class="modal-conteudo">
+            <h2>Muito Bem!!!</h2>
+
+            <p>
+                Você salvou o mundo!
+                <br><br>
+                Mas existem outros portais se abrindo...
+            </p>
+
+            <button onclick="reiniciarJogo()">Jogar Novamente</button>
+        </div>
+    </div>
+</body>
+
+</html>
